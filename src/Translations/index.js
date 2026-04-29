@@ -312,6 +312,27 @@ howItWorks: {
         { id: 4, text: "Invaluable help in understanding and mitigating our carbon footprint. Essential for any company.", name: "Omar Jassim", role: "CEO, Tech Pioneers", image: "/img4.png" }
       ]
     },
+    //   aiInsightsSection:
+    aiInsightsSection: {
+      title: "AI-Powered Insights for Real Change",
+      description: "Transform your raw data into actionable sustainability intelligence. Our powerful AI engine analyzes emission patterns and suggests targeted strategies.",
+      points: [
+        "Predictive analysis for sustainability risks",
+        "Customized recommendations to improve efficiency",
+        "Scenario modeling for goal planning"
+      ]
+    },
+  //  esgSection
+esgSection: {
+  title: "ESG Compliance & Global Standards",
+  description: "Ensure your organization meets international environmental, social, and governance standards with automated reporting.",
+  points: [
+    "Alignment with GRI and SASB standards",
+    "Automated ESG score calculation",
+    "Real-time compliance monitoring"
+  ]
+},
+
     //  pricing:
     pricing: {
   title: "Flexible Pricing Plans",

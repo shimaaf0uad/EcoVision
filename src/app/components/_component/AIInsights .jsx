@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
 import translations from "@/Translations";
@@ -30,12 +31,13 @@ export default function AIInsights() {
             className="flex-1 w-full order-2 md:order-1" 
           >
             <div className="relative rounded-[2rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.1)] border border-gray-100">
-              <img
-                src="/All -img/Num 1.jpg"
-                alt="AI Insights Dashboard"
-                className="w-full h-auto object-cover"
-                onError={(e) => { e.target.src = "https://img.freepik.com/free-vector/dashboard-user-panel-template_52683-23323.jpg" }}
-              />
+              <Image 
+          src="/All -img/Num 1.jpg" 
+              alt="AI Dashboard" 
+                 width={600} 
+              height={400} 
+             className="w-full h-auto object-cover"
+             />
             </div>
           </motion.div>
 
